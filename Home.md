@@ -6,5 +6,5 @@
 [Bombertoon HP](http://bombertoon.web.fc2.com/ "Bombertoon")
 
 ## 更新履歴
-【Ver1.0 2016/n/n】
+【Ver1.0 2016/10/31】
 初公開 2対2の対戦のみ
